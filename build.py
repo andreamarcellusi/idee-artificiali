@@ -83,7 +83,7 @@ def main():
               if not (ASSETS / "video" / f'{p["video"]}.mp4').exists():
                   raise SystemExit(f"{path}: video '{p['video']}.mp4' assente in assets/video/")
           if p.get("allegato") == "carosello":
-              pages = sorted((ASSETS / "caroselli" / p["carosello"]).glob("p-*.jpg"))
+              pages = sorted((ASSETS / "caroselli" / p["carosello"]).glob("p-*.jpg"), key=lambda f: int(f.stem[2:]))
               if not pages:
                   raise SystemExit(f"{path}: carosello '{p['carosello']}' senza pagine in assets/caroselli/")
               p["pages"] = [x.name for x in pages]
