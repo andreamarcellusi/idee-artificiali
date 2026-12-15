@@ -11,7 +11,7 @@ allegato: carosello
 carosello: pdta-alberi-decisionali
 stato: da verificare
 scritto_da: co-scritta
-linkedin: in arrivo
+linkedin: https://lnkd.in/p/d-yCHe28
 data_dati: PDTA oncologici Emilia-Romagna 2026; tariffe regionali e studi pubblicati
 versione: '1.0'
 testo: importato
