@@ -1,5 +1,5 @@
 ---
-n: 29
+n: 30
 title: 'Quanto costa non fare nulla sull’obesità?'
 date: '2026-12-15'
 summary: 'Risultati finali del progetto HETA Lab sull’obesità in Italia. In dieci anni 81,5 miliardi in più rispetto a una popolazione normopeso, solo il 41% a carico del SSN. Se un terzo delle persone con obesità scendesse di una classe di BMI, 9,1 miliardi di costi evitati e 1,51 euro risparmiati per ogni euro investito in cinque anni.'
