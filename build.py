@@ -223,6 +223,18 @@ def main():
         d = OUT / "numeri" / ds["slug"]; d.mkdir()
         (d / "index.html").write_text(env.get_template("dataset.html").render(ds=ds, page_title=ds["titolo"], description=ds["sintesi"], current="/numeri/"), encoding="utf-8")
 
+    # Indirizzi brevi (content/redirect.yml)
+    rp = CONTENT / "redirect.yml"
+    if rp.exists():
+        for path, url in (yaml.safe_load(rp.read_text(encoding="utf-8")) or {}).items():
+            d = OUT / str(path).strip("/"); d.mkdir(parents=True, exist_ok=True)
+            u = html.escape(url, quote=True)
+            (d / "index.html").write_text(
+                f'<!doctype html><html lang="it"><head><meta charset="utf-8"><title>Reindirizzamento</title>'
+                f'<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={u}">'
+                f'<link rel="canonical" href="{u}"><script>location.replace({url!r})</script></head>'
+                f'<body><p><a href="{u}">Vai alla pagina</a></p></body></html>\n', encoding="utf-8")
+
     print(f"{len(datasets)} dataset")
     print(f"ok: {len(idee)} idee, {len(preistoria)} preistoria, {n_car} caroselli -> {OUT}")
 
