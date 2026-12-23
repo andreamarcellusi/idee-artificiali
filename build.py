@@ -208,7 +208,7 @@ def main():
             env.get_template("idea.html").render(p=p, page_title=p["title"], description=p["summary"], og_image=og, current=None),
             encoding="utf-8")
 
-    for name in ["ripensamenti", "voci", "istruzioni"]:
+    for name in ["ripensamenti", "voci", "istruzioni", "libro"]:
         s = read_md(CONTENT / f"{name}.md")
         d = OUT / name
         d.mkdir()
