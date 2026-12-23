@@ -208,13 +208,23 @@ def main():
             env.get_template("idea.html").render(p=p, page_title=p["title"], description=p["summary"], og_image=og, current=None),
             encoding="utf-8")
 
-    for name in ["ripensamenti", "voci", "istruzioni", "libro"]:
+    for name in ["ripensamenti", "voci", "istruzioni"]:
         s = read_md(CONTENT / f"{name}.md")
         d = OUT / name
         d.mkdir()
         (d / "index.html").write_text(
             env.get_template("section.html").render(s=s, page_title=s["title"], description=s.get("intro"), current=f"/{name}/"),
             encoding="utf-8")
+
+    # Il libro: pagina dedicata, con istruzioni e PDF da scaricare
+    s = read_md(CONTENT / "libro.md")
+    pdf = ASSETS / "libro" / s["file"]
+    (OUT / "libro").mkdir()
+    (OUT / "libro" / "index.html").write_text(
+        env.get_template("libro.html").render(s=s, pdf_url=f"{base}/assets/libro/{s['file']}",
+            pdf_peso=f"{pdf.stat().st_size / 1024 ** 2:.1f} MB".replace(".", ","),
+            og_image=f"{site_url}/assets/libro/og-libro.jpg", page_title=s["title"], description=s["intro"], current="/libro/"),
+        encoding="utf-8")
 
     s = read_md(CONTENT / "numeri.md")
     (OUT / "numeri").mkdir()

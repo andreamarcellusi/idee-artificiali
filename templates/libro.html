@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block body %}
+<section class="cover libro-top"><div class="wrap">
+  <img class="libro-cop" src="{{ base }}/assets/libro/copertina.jpg" width="720" height="1016" alt="Copertina del libro «Idee poco intelligenti e molto artificiali 2026»">
+  <div>
+    <h1>Idee <s>poco</s> intelligenti e <em>molto</em> artificiali 2026</h1>
+    <p class="libro-sub">{{ s.sottotitolo }}</p>
+    <p class="lede">{{ s.intro }}</p>
+    <p class="libro-btn"><a class="btn" href="{{ pdf_url }}" download>Scarica il PDF</a> <a class="btn sec" href="{{ pdf_url }}" target="_blank" rel="noopener">Leggi nel browser</a></p>
+    <p class="libro-meta">Gratis · {{ s.pagine }} pagine · {{ pdf_peso }} · {{ s.edizione }}</p>
+    <p class="libro-carta">{{ s.cartaceo }}</p>
+  </div>
+</div></section>
+<section class="paper"><div class="wrap">
+  <div class="sec-h"><h2>Istruzioni per l'uso</h2><p>Come si scarica, come si legge, che cosa se ne può fare.</p></div>
+  <h3 class="sub">Scaricarlo</h3>
+  <div class="three due">{% for it in s.scaricare %}<div><b>{{ it.titolo }}</b><p>{{ it.testo }}</p></div>{% endfor %}</div>
+  <h3 class="sub">Leggerlo, come si fa una camminata</h3>
+  <dl class="libro-leg">{% for it in s.leggere %}<div><dt>{{ it.titolo }}</dt><dd>{{ it.testo }}</dd></div>{% endfor %}</dl>
+  <h3 class="sub">Che cosa c'è dentro</h3>
+  <div class="libro-parti">{% set ns = namespace(n=0) %}{% for p in s.parti %}<div><h4>{{ p.nome }}</h4><ol start="{{ ns.n + 1 }}">{% for c in p.capitoli %}<li>{{ c }}</li>{% endfor %}</ol></div>{% set ns.n = ns.n + p.capitoli|length %}{% endfor %}</div>
+  <p class="libro-fine">{{ s.chiusura }}</p>
+  <h3 class="sub">Usarlo</h3>
+  <div class="prose">{{ s.body_html|safe }}</div>
+  <p class="libro-btn"><a class="btn" href="{{ pdf_url }}" download>Scarica il PDF</a></p>
+</div></section>
+{% endblock %}
