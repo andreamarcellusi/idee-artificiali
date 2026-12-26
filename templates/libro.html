@@ -6,7 +6,7 @@
     <h1>Idee <s>poco</s> intelligenti e <em>molto</em> artificiali 2026</h1>
     <p class="libro-sub">{{ s.sottotitolo }}</p>
     <p class="lede">{{ s.intro }}</p>
-    <p class="libro-btn"><a class="btn" href="{{ pdf_url }}" download>Scarica il PDF</a> <a class="btn sec" href="{{ pdf_url }}" target="_blank" rel="noopener">Leggi nel browser</a></p>
+    <p class="libro-btn"><a class="btn" href="{{ pdf_url }}" download data-goatcounter-click="libro-pdf-scarica" data-goatcounter-title="Libro: scarica il PDF">Scarica il PDF</a> <a class="btn sec" href="{{ pdf_url }}" target="_blank" rel="noopener" data-goatcounter-click="libro-pdf-leggi" data-goatcounter-title="Libro: leggi nel browser">Leggi nel browser</a></p>
     <p class="libro-meta">Gratis · {{ s.pagine }} pagine · {{ pdf_peso }} · {{ s.edizione }}</p>
     <p class="libro-carta">{{ s.cartaceo }}</p>
   </div>
@@ -22,6 +22,6 @@
   <p class="libro-fine">{{ s.chiusura }}</p>
   <h3 class="sub">Usarlo</h3>
   <div class="prose">{{ s.body_html|safe }}</div>
-  <p class="libro-btn"><a class="btn" href="{{ pdf_url }}" download>Scarica il PDF</a></p>
+  <p class="libro-btn"><a class="btn" href="{{ pdf_url }}" download data-goatcounter-click="libro-pdf-scarica" data-goatcounter-title="Libro: scarica il PDF">Scarica il PDF</a></p>
 </div></section>
 {% endblock %}
