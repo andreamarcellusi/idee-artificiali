@@ -14,6 +14,17 @@
 </div></section>
 <div class="ticker"><div>{% for t in site.ticker %}<span>{{ t }}</span><span>·</span>{% endfor %}</div></div>
 
+<section class="paper libro-home"><div class="wrap">
+  <a class="lh-cop" href="{{ base }}/libro/"><img src="{{ base }}/assets/libro/copertina.jpg" width="720" height="1016" alt="Copertina del libro «Idee poco intelligenti e molto artificiali 2026»"></a>
+  <div>
+    <div class="kicker">È uscito il libro</div>
+    <h2>{{ libro.sottotitolo }}</h2>
+    <p>{{ libro.intro }}</p>
+    <p class="libro-btn"><a class="btn" href="{{ base }}/libro/" data-goatcounter-click="home-libro" data-goatcounter-title="Home: vai al libro">Vai al libro</a></p>
+    <p class="libro-meta">Gratis · {{ libro.pagine }} pagine in PDF · {{ libro.edizione }}</p>
+  </div>
+</div></section>
+
 <section class="paper genesi"><div class="wrap">
   <div class="sec-h"><h2>{{ genesi.title }}</h2><p>{{ genesi.sottotitolo }}</p></div>
   <ol class="steps">

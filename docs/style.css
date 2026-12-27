@@ -246,3 +246,13 @@ figure.single.video{max-width:min(65ch,540px)} figure.single video{display:block
 .libro-parti ol{margin:0;padding-left:28px}.libro-parti li{margin-bottom:4px}
 .libro-fine{max-width:65ch;margin:22px 0 0}
 @media(max-width:760px){.libro-top .wrap{grid-template-columns:1fr;gap:28px}.libro-cop{max-width:230px}.libro-leg div{grid-template-columns:1fr}}
+
+/* il libro in home */
+.libro-home{border-bottom:1px solid var(--line)}
+.libro-home .wrap{display:grid;grid-template-columns:170px minmax(0,1fr);gap:36px;align-items:center;padding-block:36px 40px}
+.lh-cop img{display:block;width:100%;border-radius:3px;box-shadow:0 8px 22px rgba(15,26,51,.28)}
+.libro-home h2{margin:6px 0 10px;font-family:var(--display);font-size:clamp(22px,3vw,32px);line-height:1.15;color:var(--ink)}
+.libro-home p{max-width:62ch;margin:0}
+.libro-home .libro-btn{margin-top:18px}
+.libro-home .libro-meta{margin-top:12px}
+@media(max-width:760px){.libro-home .wrap{grid-template-columns:104px minmax(0,1fr);gap:18px;align-items:start}}

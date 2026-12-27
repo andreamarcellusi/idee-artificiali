@@ -10,7 +10,7 @@ chi_firma: >-
   linguistici aiutano, l'università non c'entra.
 lede: >-
   Un professore, qualche modello linguistico e il mercato farmaceutico
-  italiano. Le fonti sono vere, i numeri verificati, le conclusioni discutibili
+  italiano. Le fonti sono vere, i numeri controllabili, le conclusioni discutibili
   per costruzione. Il tentativo è portare la ricerca fuori dalle riviste, fino a chi
   decide, prescrive, paga o aspetta un farmaco.
 prompts:
@@ -62,6 +62,8 @@ licenza_dati: CC BY 4.0
 
 # Novità del sito mostrate sotto la rete (le tre più recenti). Aggiungere in cima.
 novita:
+  - data: 2026-12-26
+    testo: "È uscito il libro «Idee poco intelligenti e molto artificiali 2026»: 149 pagine in PDF, gratis, nella sezione Il libro"
   - data: 2026-11-17
     testo: "Idea n. 26 sul Fondo innovativi 2026-2029, con il video del caso base: è il primo video archiviato qui, non più solo su LinkedIn"
   - data: 2026-11-08

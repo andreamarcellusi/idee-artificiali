@@ -12,7 +12,11 @@ stato: verificato
 scritto_da: co-scritta
 linkedin: https://www.linkedin.com/posts/andrea-marcellusi-5564642a_scenari-legge-di-bilancio-ai-ugcPost-7525143386719444993-IfF3/
 data_dati: 30 ott 2026 (A.C. 3174) · consuntivo AIFA 2025
-versione: '1.0'
+versione: '1.1'
+correzioni:
+- versione: '1.1'
+  data: '2026-12-27'
+  testo: "Slide 2 del carosello: il tetto 2025 per gli acquisti diretti era l'8,30% del Fondo sanitario, non l'8,60%, che vale dal 2026. Gli importi (tetto 11.235 milioni, sfondamento 4.767) erano già calcolati sull'8,30% e non cambiano. Il carosello resta com'è uscito su LinkedIn."
 testo: importato
 fonti:
 - titolo: A.C. 3174, DDL bilancio 2027, artt. 71-72 e relazione tecnica pp. 316-317
