@@ -233,6 +233,11 @@ def main():
         d = OUT / "numeri" / ds["slug"]; d.mkdir()
         (d / "index.html").write_text(env.get_template("dataset.html").render(ds=ds, page_title=ds["titolo"], description=ds["sintesi"], current="/numeri/"), encoding="utf-8")
 
+    # Pagine autonome, non collegate al sito: pagine/<nome>/ -> /<nome>/
+    for d in sorted((ROOT / "pagine").glob("*")):
+        if d.is_dir():
+            shutil.copytree(d, OUT / d.name)
+
     # Indirizzi brevi (content/redirect.yml)
     rp = CONTENT / "redirect.yml"
     if rp.exists():
