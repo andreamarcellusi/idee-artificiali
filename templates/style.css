@@ -256,3 +256,7 @@ figure.single.video{max-width:min(65ch,540px)} figure.single video{display:block
 .libro-home .libro-btn{margin-top:18px}
 .libro-home .libro-meta{margin-top:12px}
 @media(max-width:760px){.libro-home .wrap{grid-template-columns:104px minmax(0,1fr);gap:18px;align-items:start}}
+.libro-spot{padding:0 0 64px;color:var(--cream)}.libro-spot .wrap{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:48px;align-items:center}
+.libro-spot video{display:block;width:100%;height:auto;aspect-ratio:4/5;background:#0f1a30;border-radius:3px}
+.libro-spot h2{margin:0 0 10px;font-family:var(--display);font-size:clamp(26px,3vw,36px);line-height:1.1;color:var(--cream)}.libro-spot p{margin:0;max-width:46ch;opacity:.85}
+@media(max-width:760px){.libro-spot .wrap{grid-template-columns:1fr;gap:16px}.libro-spot .wrap>div{order:-1}.libro-top .wrap{grid-template-columns:1fr;gap:28px}.libro-cop{max-width:230px}.libro-leg div{grid-template-columns:1fr}}

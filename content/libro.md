@@ -8,6 +8,10 @@ file: Idee_poco_intelligenti_e_molto_artificiali_2026.pdf
 pagine: 149
 edizione: Prima edizione, dicembre 2026
 cartaceo: "La versione stampata è in preparazione: arriverà su Amazon, a colori, nel formato 17 × 24 cm."
+spot:
+  file: spot-libro-2026
+  titolo: Il libro in 32 secondi
+  testo: "Lo spot, con la musica e senza voce: si capisce anche ad audio spento."
 scaricare:
   - titolo: Dal computer
     testo: "Premi «Scarica il PDF»: il file finisce nella cartella dei download. Se vuoi solo dare un'occhiata, «Leggi nel browser» lo apre senza salvarlo."
